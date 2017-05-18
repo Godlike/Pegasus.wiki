@@ -1,6 +1,7 @@
 ### Collisions:
 
 1. Simple Shapes
+2. Simple Shape Intersections
 2. Bounding Volumes
 3. Collision Detector
 4. Collision Resolver
