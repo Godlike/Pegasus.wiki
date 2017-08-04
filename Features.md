@@ -19,14 +19,14 @@ Legend: Done, _Absent_
 * _Island based sleeping_
 * _The time of impact_
 * _Constraints_
-* Springs
-* Links
 
 ### Integrator:
 * Dynamic bodies
-* _Static bodies_
+* Static bodies
 * _Kinematic bodies_
 * Rigid Body Physics: Linear motion, _Non-linear motion_, _Angular motion_, _Friction_, Force generators, _Impulse generators_
+* Springs
+* Links
 * _Soft Body Physics_
 * _Constraint-Based Physics_
 * Particle Physics
