@@ -1,7 +1,7 @@
 ### On Ubuntu:
 
 Install essential components:
-    sudo apt-get install build-essential git cmake gcc g++
+`    sudo apt-get install build-essential git cmake gcc g++`
 
 Install dependencies:
 `sudo apt-get install freeglut3 freeglut3-dev libglew1.5 libglew1.5-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libxtst-dev xvfb libxmu-dev libxi-dev`
