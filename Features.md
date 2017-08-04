@@ -19,6 +19,8 @@ Legend: Done, _Absent_
 * _Island based sleeping_
 * _The time of impact_
 * _Constraints_
+* Springs
+* Links
 
 ### Integrator:
 * Dynamic bodies
