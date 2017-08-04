@@ -1,5 +1,6 @@
 ### On Ubuntu:
 _Tested on Ubuntu 16.04._
+
 Install essential components:
 `sudo apt-get install build-essential git cmake gcc g++`
 
@@ -17,6 +18,7 @@ Run the demo:
 
 ### On Windows:
 _Tested on Windows 10._
+
 1. [Download GitHub Windows client](https://desktop.github.com/)
 2. Clone repository with the application from `git@github.com:Godlike/Pegasus.git`
 3. [Download CMake GUI for Windows](https://cmake.org/)
