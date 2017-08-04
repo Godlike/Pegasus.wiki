@@ -24,6 +24,11 @@ Legend: Done, _Absent_
 * Dynamic bodies
 * _Static bodies_
 * _Kinematic bodies_
-* Rigid Body Physics: Linear motion, _Non-linear motion_, _Friction_, _Rotation_, Force generators, _Impulse generators_
+* Rigid Body Physics: Linear motion, _Non-linear motion_, _Angular motion_, _Friction_, Force generators, _Impulse generators_
 * _Soft Body Physics_
 * _Constraint-Based Physics_
+* Particle Physics
+* _Liquids Physics_
+* _Gases Physics_
+* _Clothes Physics_
+* _Ragdolls_
