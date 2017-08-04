@@ -20,7 +20,7 @@ Legend: Done, _Absent_
 * _The time of impact_
 * _Constraints_
 
-### Integrator
+### Integrator:
 * Dynamic bodies
 * _Static bodies_
 * _Kinematic bodies_
