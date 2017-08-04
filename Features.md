@@ -1,4 +1,4 @@
-Legend: Done, _Absent_
+Legend: Done, _Planned_
 
 ### Collision detector:
 * Basic primitives: Ray, Plane, _Triangle_, Sphere, _Cone_, _Cylinder_, _Capsule_, Box
