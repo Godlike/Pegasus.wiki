@@ -20,8 +20,8 @@ Run Demo:
 
 ### On Windows:
 
-1. [Download GutHub](https://desktop.github.com/)
+1. [Download GitHub Windows client](https://desktop.github.com/)
 2. Clone repository with the application from `git@github.com:Godlike/Pegasus.git`
-3. [Download CMake GUI](https://cmake.org/)
+3. [Download CMake GUI for Windows](https://cmake.org/)
 4. Create a Visual Studio Project using CMake GUI
 5. Open the project in VS, build it and run the demo
