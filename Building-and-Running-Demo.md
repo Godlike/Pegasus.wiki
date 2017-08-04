@@ -12,7 +12,7 @@ Clone and initialize:
 Build:
 `mkdir build && cd build && cmake .. && make && chmod +x ./PegasusPhysics`
 
-Run Demo:
+Run the demo:
 `./PegasusPhysics`
 
 ### On Windows:
