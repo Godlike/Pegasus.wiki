@@ -14,4 +14,4 @@ _Tested on Windows 10._
 2. Clone repository with the application from `git@github.com:Godlike/Pegasus.git`
 3. [Download CMake GUI for Windows](https://cmake.org/)
 4. Create a Visual Studio Project using CMake GUI
-5. Open the project in VS, build it and run the demo
+5. Open the solution in VS, build it and run ```PegasusDemo``` project.
