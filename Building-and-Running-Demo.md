@@ -5,7 +5,7 @@ _Tested on Ubuntu 16.04._
 ```sudo apt-get install build-essential git cmake gcc g++```
 
 2. Install dependencies:  
-```sudo apt-get install freeglut3 freeglut3-dev libglew1.5 libglew1.5-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libxtst-dev xvfb libxmu-dev libxi-dev```
+```sudo apt-get install freeglut3 freeglut3-dev libglew1.5 libglew1.5-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libxtst-dev xvfb libxmu-dev libxi-dev libxinerama-dev```
 
 3. Clone and initialize:  
 ```git clone git@github.com:Godlike/Pegasus.git && cd Pegasus```  
