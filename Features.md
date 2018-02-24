@@ -7,7 +7,6 @@
 ### Collision resolver
 * Static rigid bodies 
 * Dynamic rigid bodies
-* Stable stacking
 
 ### Integrator
 * Static bodies
@@ -32,6 +31,7 @@
 * _Compound geometries_
 
 ### Collision resolver
+* _Stable stacking_
 * _Island based sleeping_
 * _The time of impact_
 * _Constraints_
