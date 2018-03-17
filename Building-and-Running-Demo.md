@@ -23,3 +23,15 @@ _Tested on Windows 10 VS 2017._
 3. [Download CMake GUI for Windows](https://cmake.org/)
 4. Create a Visual Studio Project using CMake GUI
 5. Open the solution in VS, build it and run ```PegasusDemo``` project.
+
+### On Mac OS:
+_Tested on Mac OS High Sierra._
+1. [Install CMake](https://cmake.org/install/)
+2. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+3. Clone and initialize:  
+```git clone git@github.com:Godlike/Pegasus.git && cd Pegasus```  
+```git submodule init && git submodule update --init --recursive```
+4. Build:  
+```mkdir build && cd build && cmake .. && make && chmod +x ./output/PegasusPhysics```
+5. Run the demo:  
+```./output/PegasusPhysics```
