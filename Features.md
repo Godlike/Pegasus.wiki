@@ -4,7 +4,7 @@
 * Primitives: Plane, Ray, Sphere, Box
 * Contact point calculation
 * Intersection, Contact normal, Penetration depth
-* Bounding sphere, Axis-aligned bounding box, Oriented bounding box
+* Bounding sphere, AABB, OBB
 
 ### Collision resolver
 * Static rigid bodies 
