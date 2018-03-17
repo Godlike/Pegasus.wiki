@@ -11,9 +11,9 @@ _Tested on Ubuntu 16.04._
 ```git clone git@github.com:Godlike/Pegasus.git && cd Pegasus```  
 ```git submodule init && git submodule update --init --recursive```
 4. Build:  
-```mkdir build && cd build && cmake .. && make && chmod +x ./PegasusPhysics```
+```mkdir build && cd build && cmake .. && make && chmod +x ./output/PegasusPhysics```
 5. Run the demo:  
-```./PegasusPhysics```
+```./output/PegasusPhysics```
 
 ### On Windows:
 _Tested on Windows 10 VS 2017._
