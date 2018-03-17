@@ -1,6 +1,8 @@
 ## Done
 ### Collision detector
-* Plane, Ray, Sphere, Box primitives
+* Discrete collision detection
+* Primitives: Plane, Ray, Sphere, Box
+* Contact point calculation
 * Intersection, Contact normal, Penetration depth
 * Bounding sphere, Axis-aligned bounding box, Oriented bounding box
 
@@ -19,15 +21,13 @@
 
 ## Planned
 ### Collision detector
-* _Ray casting_
-* _Triangle_, _Cone_, _Cylinder_, _Capsule_
-* _Contact point calculation_
-* _8-DOP_, _Convex hull_
+* _Swept sphere based continuous collision detection_
+* _Ray trasing_
+* _Primitives_: _Triangle_, _Cone_, _Cylinder_, _8-DOP_, _Convex hull_
 * _Sphere tree_, _AABB tree_, _OBB tree_, _8-DOP tree_, _Convex Hull tree_
 * _Space partitioning tree_
-* _Broad phase collision detection_
 * _Narrow phase collision detection_
-* _Swept sphere based continuous collision detection_
+* _Broad phase collision detection_
 * _Compound geometries_
 
 ### Collision resolver
@@ -37,8 +37,8 @@
 * _Constraints_
 
 ### Integrator
-* _Kinematic bodies_
 * _Angular motion_ 
+* _Kinematic bodies_
 * _Friction_
 * _Impulse generators_
 * _Constraint-Based Physics_
