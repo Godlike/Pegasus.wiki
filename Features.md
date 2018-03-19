@@ -2,8 +2,7 @@
 ### Collision detector
 * Discrete collision detection
 * Primitives: Plane, Ray, Sphere, Box
-* Contact point calculation
-* Intersection, Contact normal, Penetration depth
+* Intersection, Contact normal, Penetration depth, Contact point calculation (GJK, EPA)
 * Bounding sphere, AABB, OBB
 
 ### Collision resolver
