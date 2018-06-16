@@ -32,9 +32,11 @@ Sphere
 Collision detection is handled using custom implementations of Jacobi Eigenvalue, Quickhull Convex Hull, Half-Edge Data Structure, CSO, GJK and EPA algorithms.
 
 ### Collision resolution
-Collision resolution is based on the constraint collision model and implemented using such techniques as Sequential Impules, Restitution Slop, and Warm Starting to help improve overall stabity of the system.
+Collision resolution is based on the constraint collision model and implemented using such techniques as Sequential Impulses, Restitution Slop, and Warm Starting to help improve the overall stability of the system.
 
 ### Integration
-Pegasus provides an API for creation of Dynamic and Static rigid bodies. Creating new simulation is as simple as creation new `Scene` object, and population of the new `Scene` could be peformd trought high-level OOP based API or trough low level Functional handle-based API, which provides developer with the flexibily when performas is needed.
+Pegasus provides an API for creation of Dynamic and Static rigid bodies. Creating new simulation is as simple as creating new `Scene` object, and a population of the new `Scene` could be performed through high-level OOP based API or through low level Functional handle-based API, which provides a developer with the flexibility when performance is needed.
 
-![](https://dl.dropboxusercontent.com/s/3ppn652zd5m0frf/StaticBox.gif)
+![](https://dl.dropboxusercontent.com/s/3ppn652zd5m0frf/StaticBox.gif) 
+
+![](https://dl.dropboxusercontent.com/s/opuufcvpptooeu1/Spheres.gif)
