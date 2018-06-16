@@ -39,4 +39,6 @@ Pegasus provides an API for creation of Dynamic and Static rigid bodies. Creatin
 
 ![](https://dl.dropboxusercontent.com/s/3ppn652zd5m0frf/StaticBox.gif) 
 
-![](https://dl.dropboxusercontent.com/s/opuufcvpptooeu1/Spheres.gif)
+![](https://dl.dropboxusercontent.com/s/7hq5jr4h5eyanet/Spheres.gif)
+
+![](https://dl.dropboxusercontent.com/s/x5wua19ianweu1n/SpheresInTheBox.gif)
