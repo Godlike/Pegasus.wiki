@@ -3,7 +3,7 @@
 [![Build Status](https://travis-ci.org/Godlike/Pegasus.svg?branch=master)](https://travis-ci.org/Godlike/Pegasus) [![Build status](https://ci.appveyor.com/api/projects/status/fnf0kri6wpyit1pi?svg=true)](https://ci.appveyor.com/project/ilia-glushchenko/pegasus)
 
 ### About
-Pegasus is a cross-platform C++ game physics engine that is written with the data-oriented design in mind with minimum external dependencies (GLM and SPDLog). The aim of this project is to implement a robust, modern and simple to use API for game physics computations. The main motivation to write this engine was curiosity and desire to write physics code that utilizes a modern approach to software development, such as cache friendly code, high parallelization ability (CPU and GPU with CS), robust memory management with model C++ standard versions.
+Pegasus is a cross-platform C++ game physics engine that is written with the data-oriented design in mind with minimum external dependencies (GLM and SPDLog). The aim of this project is to implement a robust, modern and simple to use API for game physics computations. The main motivation to write this engine was curiosity and desire to write physics code that utilizes a modern approach to software development, such as cache friendly code, high parallelization ability (CPU and GPU with CS), robust memory management with modern C++ standard versions.
 
 * [Building and Running Demo](https://github.com/Godlike/Pegasus/wiki/Building-and-Running-Demo)
 * [Features](https://github.com/Godlike/Pegasus/wiki/Features)
